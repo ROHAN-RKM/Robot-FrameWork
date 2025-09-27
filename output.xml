@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.11.5 on win32)" generated="2025-09-24T20:20:41.613172" rpa="false" schemaversion="5">
+<suite id="s1" name="DDT3" source="C:\Users\RKM_4\PycharmProjects\PythonProject\Resources\DDT3.robot">
+<kw name="opening my browser" owner="resource" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:42.674705" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-24T20:20:42.674705" elapsed="12.258014"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-24T20:20:54.933718" elapsed="0.031163"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:42.674705" elapsed="12.291175"/>
+</kw>
+<test id="s1-t1" name="LoginTestUsingExcel" line="10">
+<kw name="Invalid">
+<kw name="inputing username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:54.968018" level="INFO">Typing text 'hdgd' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:54.968018" elapsed="0.077265"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-09-24T20:20:54.968018" elapsed="0.077265"/>
+</kw>
+<kw name="inputing password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.045283" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.045283" elapsed="0.066300"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-09-24T20:20:55.045283" elapsed="0.066300"/>
+</kw>
+<kw name="click login button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.111583" level="INFO">Clicking button 'xpath://button[@id='submit']'.</msg>
+<arg>xpath://button[@id='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.111583" elapsed="0.067980"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.111583" elapsed="0.067980"/>
+</kw>
+<kw name="Error message should be shown" owner="resource">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.179563" level="INFO">Current page contains text 'Your username is invalid!'.</msg>
+<arg>Your username is invalid!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.179563" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.179563" elapsed="0.000000"/>
+</kw>
+<arg>username=hdgd</arg>
+<arg>password=Password123</arg>
+<status status="PASS" start="2025-09-24T20:20:54.966903" elapsed="0.212660"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:54.965880" elapsed="0.213683"/>
+</test>
+<test id="s1-t2" name="LoginTestUsingExcel" line="10">
+<kw name="Invalid">
+<kw name="inputing username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.194285" level="INFO">Typing text '' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.192862" elapsed="0.054583"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-09-24T20:20:55.192862" elapsed="0.055184"/>
+</kw>
+<kw name="inputing password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.248046" level="INFO">Typing text 'Password123' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.248046" elapsed="0.029110"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-09-24T20:20:55.248046" elapsed="0.029110"/>
+</kw>
+<kw name="click login button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.277156" level="INFO">Clicking button 'xpath://button[@id='submit']'.</msg>
+<arg>xpath://button[@id='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.277156" elapsed="0.049863"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.277156" elapsed="0.049863"/>
+</kw>
+<kw name="Error message should be shown" owner="resource">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.327019" level="INFO">Current page contains text 'Your username is invalid!'.</msg>
+<arg>Your username is invalid!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.327019" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.327019" elapsed="0.000000"/>
+</kw>
+<arg>username=${Empty}</arg>
+<arg>password=Password123</arg>
+<status status="PASS" start="2025-09-24T20:20:55.192328" elapsed="0.134691"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.179563" elapsed="0.147456"/>
+</test>
+<test id="s1-t3" name="LoginTestUsingExcel" line="10">
+<kw name="Invalid">
+<kw name="inputing username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.360617" level="INFO">Typing text 'hfhw' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.360617" elapsed="0.057923"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-09-24T20:20:55.327019" elapsed="0.091521"/>
+</kw>
+<kw name="inputing password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.419543" level="INFO">Typing text 'fhdh' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.419543" elapsed="0.047993"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-09-24T20:20:55.419543" elapsed="0.047993"/>
+</kw>
+<kw name="click login button" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.468543" level="INFO">Clicking button 'xpath://button[@id='submit']'.</msg>
+<arg>xpath://button[@id='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.468543" elapsed="0.046615"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.467536" elapsed="0.047622"/>
+</kw>
+<kw name="Error message should be shown" owner="resource">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2025-09-24T20:20:55.522156" level="INFO">Current page contains text 'Your username is invalid!'.</msg>
+<arg>Your username is invalid!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.515158" elapsed="0.006998"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.515158" elapsed="0.006998"/>
+</kw>
+<arg>username=hfhw</arg>
+<arg>password=fhdh</arg>
+<status status="PASS" start="2025-09-24T20:20:55.327019" elapsed="0.195137"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.327019" elapsed="0.195137"/>
+</test>
+<kw name="closing my browser" owner="resource" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-09-24T20:20:55.523158" elapsed="2.144651"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:55.523158" elapsed="2.144651"/>
+</kw>
+<status status="PASS" start="2025-09-24T20:20:41.613172" elapsed="16.054637"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="DDT3" id="s1" pass="3" fail="0" skip="0">DDT3</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-09-24T20:20:55.179563" level="WARN">Multiple tests with name 'LoginTestUsingExcel' executed in suite 'DDT3'.</msg>
+<msg time="2025-09-24T20:20:55.327019" level="WARN">Multiple tests with name 'LoginTestUsingExcel' executed in suite 'DDT3'.</msg>
+</errors>
+</robot>
